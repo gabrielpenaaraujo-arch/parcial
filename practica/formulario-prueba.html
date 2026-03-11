@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulario con seleccion </title>
+         <link rel="stylesheet" href="form-prueba.css">
+    </head>
+
+    <body>
+   <h2>Formalario con seleccion</h2>
+   <p> Porfavor completa la siguiente informacion</p> 
+
+   <form action="#" method="post">
+    <fieldset>
+            <legend>Datos Personales</legend>
+            <label for="nombre">Escribe tu nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" placeholder=" Juan Pérez" required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+        <legend>Selecciona tu país:</legend>
+<select id="paises" name="paises">
+  <option value="" disabled selected>Elige un país...</option>
+  <option value="AR">Argentina</option>
+  <option value="BR">Brasil</option>
+  <option value="CA">Canadá</option>
+  <option value="CL">Chile</option>
+  <option value="CO">Colombia</option>
+  <option value="ES">España</option>
+  <option value="US">Estados Unidos</option>
+  <option value="FR">Francia</option>
+  <option value="IT">Italia</option>
+  <option value="MX">México</option>
+  <option value="PE">Perú</option>
+  <option value="GB">Reino Unido</option>
+  <option value="UY">Uruguay</option>
+  <option value="VE">Venezuela</option>
+</select>
+</fieldset>
+
+        <br>
+
+            <fieldset>
+            <legend>Género</legend>
+            <input type="radio" id="masc" name="genero" value="masculino">
+            <label for="masc">Masculino</label><br>
+            
+            <input type="radio" id="fem" name="genero" value="femenino">
+            <label for="fem">Femenino</label><br>
+            
+            <input type="radio" id="otro-g" name="genero" value="otro">
+            <label for="otro-g">Otro</label>
+        </fieldset>
+
+         <br>
+
+          <fieldset>
+            <legend>Intereses</legend>
+            <input type="checkbox" id="tec" name="intereses" value="tecnologia">
+            <label for="tec">Tecnología</label><br>
+            
+            <input type="checkbox" id="dep" name="intereses" value="deportes">
+            <label for="dep">Deportes</label><br>
+            
+            <input type="checkbox" id="art" name="intereses" value="arte">
+            <label for="art">Arte</label>
+        </fieldset>
+
+        <br>
+    <button type="submit">Enviar Formulario</button>
+
+   </form>
+    </body>
+</html>
